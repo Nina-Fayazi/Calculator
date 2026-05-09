@@ -1,0 +1,23 @@
+.calculator {
+    width: 320px;
+    border-radius: 15px;
+    background-color: #222;
+}
+
+#display {
+    background-color: #e9ecef;
+    height: 60px;
+    border: none;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+button {
+    height: 60px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+button:active {
+    transform: scale(0.95);
+}
